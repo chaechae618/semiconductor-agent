@@ -1,3 +1,18 @@
+import urllib.request
+import os
+
+# 데이터 자동 다운로드
+if not os.path.exists("data/secom.data"):
+    os.makedirs("data", exist_ok=True)
+    urllib.request.urlretrieve(
+        "https://archive.ics.uci.edu/ml/machine-learning-databases/secom/secom.data",
+        "data/secom.data"
+    )
+    urllib.request.urlretrieve(
+        "https://archive.ics.uci.edu/ml/machine-learning-databases/secom/secom_labels.data",
+        "data/secom_labels.data"
+    )
+
 import streamlit as st
 import pandas as pd
 import numpy as np
