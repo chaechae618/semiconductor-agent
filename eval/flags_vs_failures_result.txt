@@ -1,0 +1,10 @@
+SECOM: 1567 runs, 104 failed (6.6%)
+
+ contamination  flagged  failed among flagged  precision  recall   lift
+          0.01       16                     4      0.250   0.038   3.77
+          0.05       79                    13      0.165   0.125   2.48
+          0.10      157                    17      0.108   0.163   1.63
+          0.20      314                    25      0.080   0.240   1.20
+
+Isolation Forest anomaly score as a failure ranking: ROC-AUC 0.537
+supervised random forest, 5-fold CV:                 ROC-AUC 0.746
