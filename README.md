@@ -42,6 +42,7 @@ I wanted to see how far an agent could carry that loop: **notice unusual runs, b
 ## 🏗️ Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     S[("🧪 SECOM<br/>1,567 runs x 590 sensors")]:::store --> K1["🌲 Skill 1<br/>Isolation Forest flags 5 %"]:::ai
     PDF(["📑 IEEE Access paper"]):::input --> K2A["📖 Skill 2<br/>Document Parse"]:::ai
